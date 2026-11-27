@@ -1,0 +1,14 @@
+node_modules
+.next
+.tools
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/.session-secret
+data/backups
+.env*
+!.env.example
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+.artifacts

@@ -1,0 +1,14 @@
+node_modules
+.next
+.tools
+.git
+.gitignore
+data
+.env
+.env.*
+server.log
+server.pid
+*.tsbuildinfo
+.artifacts
+.DS_Store
+deploy
